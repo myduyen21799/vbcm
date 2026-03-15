@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Vietnamese Baptist Church Mississauga</title>
+	<link href="https://fonts.googleapis.com/css?family=Roboto:400,700&display=swap" rel="stylesheet">
+	<style>
+		body {
+			margin: 0;
+			font-family: 'Roboto', Arial, sans-serif;
+			background: #f9fafc;
+			color: #222;
+		}
+		.container {
+			display: flex;
+			min-height: 100vh;
+		}
+		.sidebar {
+			background: #1e90ff;
+			color: #fff;
+			width: 260px;
+			padding: 32px 0 0 0;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			box-shadow: 2px 0 8px rgba(30,144,255,0.08);
+		}
+		.sidebar h1 {
+			font-size: 1.5em;
+			margin-bottom: 32px;
+			text-align: center;
+			font-weight: 700;
+			letter-spacing: 1px;
+		}
+		.nav {
+			width: 100%;
+		}
+		.nav button {
+			width: 100%;
+			background: none;
+			border: none;
+			color: #fff;
+			font-size: 1.1em;
+			padding: 16px 0;
+			text-align: left;
+			padding-left: 40px;
+			cursor: pointer;
+			transition: background 0.2s;
+		}
+		.nav button:hover, .nav button.active {
+			background: #1565c0;
+		}
+		.submenu {
+			background: #2196f3;
+			padding-left: 60px;
+		}
+		.submenu button {
+			font-size: 0.98em;
+			padding: 10px 0;
+		}
+		.content {
+			flex: 1;
+			padding: 48px 40px;
+			background: #fff;
+			box-shadow: 0 0 16px rgba(30,144,255,0.04);
+		}
+		h2 {
+			color: #1e90ff;
+			margin-top: 0;
+		}
+		.youtube-video {
+			width: 100%;
+			max-width: 600px;
+			aspect-ratio: 16/9;
+			margin: 24px 0;
+		}
+		.photos-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+			gap: 16px;
+		}
+		.photos-grid img {
+			width: 100%;
+			border-radius: 8px;
+			box-shadow: 0 2px 8px rgba(30,144,255,0.08);
+		}
+		.events-list {
+			list-style: none;
+			padding: 0;
+		}
+		.events-list li {
+			background: #e3f2fd;
+			margin-bottom: 12px;
+			padding: 16px;
+			border-radius: 8px;
+			color: #1565c0;
+		}
+		@media (max-width: 800px) {
+			.container {
+				flex-direction: column;
+			}
+			.sidebar {
+				width: 100%;
+				flex-direction: row;
+				justify-content: space-between;
+				padding: 16px;
+			}
+			.nav, .submenu {
+				width: auto;
+				padding-left: 0;
+			}
+			.content {
+				padding: 24px 10px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<div class="container">
+		<aside class="sidebar">
+			<h1>Vietnamese Baptist Church<br>Mississauga</h1>
+			<nav class="nav">
+				<button class="active" onclick="showPage('main')">Main Page</button>
+				<button onclick="showPage('about')">About Us</button>
+				<div id="about-submenu" class="submenu" style="display:none;">
+					<button onclick="showPage('history')">Our History</button>
+					<button onclick="showPage('board')">Our Board of Directors</button>
+					<button onclick="showPage('mission')">Our Mission</button>
+				</div>
+				<button onclick="showPage('services')">Sunday Services</button>
+				<button onclick="showPage('photos')">Photos</button>
+				<button onclick="showPage('events')">Upcoming Events</button>
+			</nav>
+		</aside>
+		<main class="content">
+			<section id="main" style="display:block;">
+				<h2>Welcome to Vietnamese Baptist Church Mississauga</h2>
+				<p>We are a Christ-centered community serving the broader Mississauga area. Join us for worship, fellowship, and service!</p>
+			</section>
+			<section id="about" style="display:none;">
+				<h2>About Us</h2>
+				<p>Learn more about our church's history, leadership, and mission.</p>
+			</section>
+			<section id="history" style="display:none;">
+				<h2>Our History</h2>
+				<p>[Add your church's history here]</p>
+			</section>
+			<section id="board" style="display:none;">
+				<h2>Our Board of Directors</h2>
+				<p>[List your board members here]</p>
+			</section>
+			<section id="mission" style="display:none;">
+				<h2>Our Mission</h2>
+				<p>[Describe your church's mission here]</p>
+			</section>
+			<section id="services" style="display:none;">
+				<h2>Sunday Services</h2>
+				<p>Join us every Sunday for worship and fellowship. Watch our latest services below:</p>
+				<div class="youtube-video">
+					<!-- Replace the src URL with your church's YouTube video link -->
+					<iframe width="100%" height="100%" src="https://www.youtube.com/embed/?listType=playlist&list=PLYOURPLAYLISTID" frameborder="0" allowfullscreen></iframe>
+				</div>
+			</section>
+			<section id="photos" style="display:none;">
+				<h2>Photos</h2>
+				<div class="photos-grid">
+					<!-- Add your church photos here -->
+					<img src="https://via.placeholder.com/300x200?text=Church+Photo+1" alt="Church Photo 1">
+					<img src="https://via.placeholder.com/300x200?text=Church+Photo+2" alt="Church Photo 2">
+					<img src="https://via.placeholder.com/300x200?text=Church+Photo+3" alt="Church Photo 3">
+				</div>
+			</section>
+			<section id="events" style="display:none;">
+				<h2>Upcoming Events</h2>
+				<ul class="events-list">
+					<li><strong>March 22, 2026:</strong> Youth Fellowship Night</li>
+					<li><strong>April 5, 2026:</strong> Easter Sunday Service</li>
+					<li><strong>May 10, 2026:</strong> Mother's Day Celebration</li>
+				</ul>
+			</section>
+		</main>
+	</div>
+	<script>
+		const pages = ['main', 'about', 'history', 'board', 'mission', 'services', 'photos', 'events'];
+		const submenu = document.getElementById('about-submenu');
+		const navButtons = document.querySelectorAll('.nav > button');
+
+		function showPage(page) {
+			pages.forEach(p => {
+				document.getElementById(p).style.display = 'none';
+			});
+			document.getElementById(page).style.display = 'block';
+			navButtons.forEach(btn => btn.classList.remove('active'));
+			if (page === 'about' || page === 'history' || page === 'board' || page === 'mission') {
+				submenu.style.display = 'block';
+				navButtons[1].classList.add('active');
+			} else {
+				submenu.style.display = 'none';
+				const idx = pages.indexOf(page);
+				if (idx >= 0) navButtons[idx].classList.add('active');
+			}
+		}
+	</script>
+</body>
+</html>
